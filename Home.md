@@ -1,1 +1,1 @@
-Welcome to the Yongseon-movie-project wiki!
+도메인 주도 설계 프로젝트 내용을 정리한 페이지입니다.
